@@ -2,15 +2,15 @@
 
 藏精阁最新入口网址：
 
-http://www.cjgxx.com
+https://www.cjgxx.com
 
-http://www.cjgvod.com
+https://www.cjgvod.com
 
-http://www.cjgav.net
+https://www.cjgav.net
 
-http://www.cjgdvd.com
+https://www.cjgdvd.com
 
-藏精阁最新地址： https://www.99cjg.com 【注意：除入口网址外，所有主站地址均采用 **https** 加密通讯，如有部分地区使用http打不开请带上https即可】
+藏精阁最新地址： https://www.99cjg.com 【注意：所有地址均采用 **https** 加密通讯，如有部分地区使用http打不开请带上https即可】
 
 备用地址：
 
