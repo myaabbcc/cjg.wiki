@@ -14,6 +14,9 @@ https://www.cjgdvd.com
 
 备用地址：
 
+https://www.81cjg.com  https://www.82cjg.com  https://www.83cjg.com  https://www.84cjg.com  https://www.85cjg.com 
+ https://www.86cjg.com  https://www.87cjg.com  https://www.88cjg.com  https://www.89cjg.com
+
 https://www.11cjg.com
 
 https://www.22cjg.com
