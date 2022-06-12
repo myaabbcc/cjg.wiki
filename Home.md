@@ -4,8 +4,6 @@
 
 藏精阁最新入口网址：
 
-https://www.cjgxx.com
-
 https://www.cjgmv.com
 
 https://www.cjgav.net
