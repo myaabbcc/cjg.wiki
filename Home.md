@@ -1,10 +1,10 @@
 ## 请收藏本页面 避免更换网站域名后找不到我们 （本站域名随时都会有被屏蔽的风险请务必收藏本页）
 
+360浏览器可能会提示拦截，请更换浏览器浏览
+
 藏精阁最新入口网址：
 
 https://www.cjgxx.com
-
-https://www.cjgvod.com
 
 https://www.cjgmv.com
 
@@ -18,6 +18,8 @@ https://www.cjgdvd.com
 
 https://www.111cjg.com  https://www.222cjg.com  https://www.333cjg.com  https://www.444cjg.com  https://www.666cjg.com  https://www.666cjg.com  https://www.777cjg.com  https://www.888cjg.com  https://www.999cjg.com
 
+
+以下为逐步废弃的地址：
 https://www.81cjg.com  https://www.82cjg.com  https://www.83cjg.com  https://www.84cjg.com  https://www.85cjg.com 
  https://www.86cjg.com  https://www.87cjg.com  https://www.88cjg.com  https://www.89cjg.com
 
