@@ -6,9 +6,9 @@
 
 https://www.cjgmv.com
 
-https://www.cjgav.net
+https://www.cjgav.com
 
-https://www.cjgdvd.com
+https://www.mycjg.com
 
 藏精阁最新地址 :  https://www.cjgbd.com 【注意：所有地址均采用 **https** 加密通讯，如有部分地区使用http打不开请带上https即可】
 
